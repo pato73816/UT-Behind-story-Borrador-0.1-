@@ -1,0 +1,185 @@
+Plantilla de guía de personajes
+
+Para cada personaje podemos definir:
+
+1. Nombre / Rol en la historia:
+
+2. Motivación principal: lo que más desea o busca.
+
+3. Conflictos internos: dudas, miedos, contradicciones.
+
+4. Rasgos de personalidad principales: cómo actúa y reacciona.
+
+5. Relaciones clave: con otros personajes, cómo los afectan.
+
+6. Impacto emocional para el lector: cómo querés que el lector los perciba.
+
+7. Momentos clave: escenas donde brillan o muestran su personalidad.
+
+Lucas (protagonista)
+
+1. Rol: héroe de la historia, humano que busca un final pacífico.
+
+2. Motivación: proteger a los monstruos, evitar la guerra, mantener su moral intacta.
+
+3. Conflictos internos: tensión entre usar violencia y mantener la paz; dudas sobre su propia fuerza y capacidad.
+
+4. Rasgos: determinado, empático, perseverante, creativo (garabatos y planes).
+
+5. Relaciones: vinculado con Chara (conflicto y cooperación), confianza en Toriel y Asgore.
+
+6. Impacto lector: admiración por su perseverancia y tensión por su vulnerabilidad física y emocional.
+
+7. Momentos clave: usar la determinación para activar el escudo verde, enfrentarse a Chara sin matarla, correr a la muralla norte durante el ataque humano.
+
+Chara
+
+1. Rol: wildcard, conflicto interno y externo, fuerza estratégica y caótica.
+
+2. Motivación: sobrevivir, explorar su poder, en ocasiones manipular a Lucas, curiosidad por el mundo y la guerra.
+
+3. Conflictos internos: sabe que no puede confiar totalmente en Lucas, pero su supervivencia depende de él; su naturaleza violenta contrasta con momentos de vulnerabilidad.
+
+4. Rasgos: provocadora, sarcástica, impredecible, estratégica.
+
+5. Relaciones: vinculada a Lucas (complicada, a la vez antagonista y aliada), observadora del grupo principal.
+
+6. Impacto lector: misterio, tensión constante, diversión y miedo a sus acciones imprevisibles.
+
+7. Momentos clave: manipulación de Lucas, discusión sobre matar a todos los humanos, reacción a su escudo verde, momentos de vulnerabilidad.
+
+Toriel
+
+1. Rol: madre, guía moral.
+
+2. Motivación: proteger a Lucas y al reino, mantener la paz.
+
+3. Conflictos internos: miedo a perder a Lucas, frustración ante la guerra.
+
+4. Rasgos: calmada, protectora, sabia.
+
+5. Relaciones: vínculo fuerte con Lucas, respeto y liderazgo sobre los demás monstruos.
+
+6. Impacto lector: tranquilidad y seguridad; preocupación por ella genera tensión.
+
+7. Momentos clave: darle el objeto de curación, reacción ante la cicatriz de Lucas, apoyo durante la guerra.
+
+Asgore
+
+1. Rol: líder del reino, estratega militar.
+
+2. Motivación: proteger a su pueblo, tomar decisiones difíciles para sobrevivir.
+
+3. Conflictos internos: pesar por las bajas, duda sobre cómo manejar la guerra.
+
+4. Rasgos: serio, sabio, justo, protector.
+
+5. Relaciones: relación de respeto con Lucas, liderazgo de Undyne y guardia real.
+
+6. Impacto lector: fuerza y autoridad; empatía por la responsabilidad que carga.
+
+7. Momentos clave: coordinación de patrullajes y defensas, apoyo moral.
+
+Undyne
+
+1. Rol: guerrera y comandante.
+
+2. Motivación: proteger al reino, vencer a los humanos invasores.
+
+3. Conflictos internos: miedo al colapso emocional, presión de liderar en batalla.
+
+4. Rasgos: valiente, impulsiva, competitiva, leal.
+
+5. Relaciones: cercana a Asgore, respeto hacia Lucas, interacción con Chara como “observadora de caos”.
+
+6. Impacto lector: emoción y adrenalina; inspira coraje.
+
+7. Momentos clave: llamadas de emergencia a Lucas, lucha en la muralla norte, motivación del equipo en batalla.
+
+Alphys
+
+1. Rol: Científica del reino, encargada de tecnología, estrategias y apoyo logístico.
+
+2. Motivación: Mantener a salvo a los habitantes del reino, contribuir a la defensa con inventos y análisis.
+
+3. Conflictos internos: Miedo al fracaso; duda de su propio valor frente a la guerra; inseguridad social.
+
+4. Rasgos: Inteligente, nerviosa, perfeccionista, a veces insegura, con un toque cómico involuntario.
+
+5. Relaciones: Respeto y cierta admiración hacia Undyne; relación de confianza con Asgore; puede admirar a Lucas como líder pacífico.
+
+6. Impacto lector: Genera simpatía; provoca alivio cómico en momentos tensos; inspira curiosidad sobre sus inventos.
+
+7. Momentos clave: Preparar estrategias de defensa, crear gadgets para el campo de batalla, ayudar a Lucas a analizar la magia de las almas.
+
+---
+
+Sans
+
+1. Rol: Observador, especialista en información y engaños estratégicos; soporte indirecto en batalla.
+
+2. Motivación: Proteger a los habitantes sin involucrarse demasiado en riesgos físicos; actuar como guía y contrapeso a la impulsividad.
+
+3. Conflictos internos: Pereza aparente que esconde miedo por la guerra; conciencia de que sus habilidades son poderosas pero peligrosas si se usan mal.
+
+4. Rasgos: Relajado, sarcástico, observador, enigmático; sabe más de lo que aparenta.
+
+5. Relaciones: Confianza con Papyrus, a veces se burla de él; respeto hacia Undyne y Lucas; interacción intrigante con Chara.
+
+6. Impacto lector: Humor y misterio; genera tensión cuando se revela su verdadera fuerza; aporta momentos de alivio.
+
+7. Momentos clave: Avisar de ataques sorpresa, usar trucos estratégicos, proteger el reino de manera indirecta; ocasionalmente salvar a Lucas en momentos críticos sin que él lo note.
+
+---
+
+Papyrus
+
+1. Rol: Comandante de la guardia secundaria; apoyo en batalla y motivador del grupo.
+
+2. Motivación: Ser útil, demostrar valentía y lealtad; proteger al reino y a los demás monstruos.
+
+3. Conflictos internos: Inseguridad sobre su capacidad real; quiere ser admirado y tomado en serio, pero su naturaleza exagerada genera dudas en otros.
+
+4. Rasgos: Entusiasta, ingenuo, un poco torpe, optimista; leal hasta la exageración.
+
+5. Relaciones: Hermano de Sans, admirador de Undyne, respeta a Asgore y Toriel, busca el apoyo de Lucas.
+
+6. Impacto lector: Humor, ternura y frustración cómica; aporta momentos de ligereza entre tensión.
+
+7. Momentos clave: Liderar pequeñas misiones, motivar tropas, salvar aliados de manera heroica pero graciosa; momentos de orgullo que inspiran al equipo.
+
+┌─────────────┐
+                              │   Toriel    │
+                              │ Protectora │
+                              └─────┬──────┘
+                                    │
+                                    │ apoyo / guía moral
+                                    │
+                 ┌───────────────> Lucas <───────────────┐
+                 │     Protagonista, Pacifista           │
+                 │     Determinación extrema             │
+                 │                                        │
+                 │                                        │
+             ┌───┴───┐                               ┌────┴─────┐
+             │ Chara │                               │ Asgore   │
+             │ Psicópata / Inteligente               │ Líder del│
+             │ Vinculada al alma                     │ Reino    │
+             │ Con Lucas                             │ Estratega│
+             └───┬───┘                               └────┬─────┘
+                 │                                       │
+                 │ presión / desafío                     │ defensa, liderazgo
+                 │                                       │
+        ┌────────┴────────┐                     ┌────────┴─────────┐
+        │     Undyne      │                     │      Papyrus     │
+        │ Valiente /      │                     │ Entusiasta /    │
+        │ Temperamental   │                     │ Motivador        │
+        │ Comandante      │                     │ Líder tropas     │
+        └────────┬────────┘                     └────────┬─────────┘
+                 │                                       │
+                 │ cooperación, batalla                  │ apoyo secundario
+                 │                                       │
+             ┌───┴───┐                               ┌───┴───┐
+             │ Alphys │                               │ Sans  │
+             │ Nerviosa / Inteligente                  │ Sarcástico / Gracioso
+             │ Científica, Apoyo logístico             │ Protección encubierta
+             └───────┘                               └───────┘
